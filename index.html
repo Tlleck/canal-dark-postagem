@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Canal Dark - Postagem</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+    body { max-width: 720px; margin: 0 auto; padding: 2rem 1.25rem; line-height: 1.6; color: #1f2328; background: #ffffff; }
+    @media (prefers-color-scheme: dark) { body { color: #e6edf3; background: #0d1117; } a { color: #58a6ff; } .card { border-color: #30363d; background: #161b22; } }
+    h1 { margin-top: 0; font-size: 1.85rem; }
+    .card { border: 1px solid #d0d7de; border-radius: 10px; padding: 1.25rem; background: #f6f8fa; margin: 1.25rem 0; }
+    nav a { margin-right: 1rem; font-weight: 600; }
+    footer { margin-top: 2rem; font-size: 0.9rem; opacity: 0.8; border-top: 1px solid #d0d7de; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Canal Dark - Postagem</h1>
+    <p>Ferramenta pessoal e local de operação usada exclusivamente pelo titular para verificar seus próprios canais do YouTube e enviar vídeos em modo privado por meio da YouTube Data API v3.</p>
+
+    <div class="card">
+      <h2>O que o aplicativo faz</h2>
+      <ul>
+        <li>Consulta o nome e o identificador do canal selecionado (escopo <code>youtube.readonly</code>) para evitar envios ao destino errado.</li>
+        <li>Envia vídeos e Shorts aprovados pelo titular como privados (escopo <code>youtube.upload</code>), sem publicá-los automaticamente.</li>
+        <li>Armazena a autorização apenas localmente no cofre de credenciais do Windows no computador do titular.</li>
+      </ul>
+    </div>
+
+    <p>Este aplicativo não é aberto ao público, não oferece serviços a terceiros e não coleta dados de outros usuários.</p>
+
+    <nav aria-label="Documentos legais">
+      <a href="privacidade.html">Política de Privacidade</a>
+      <a href="termos.html">Termos de Uso</a>
+    </nav>
+
+    <p>Contato de suporte: <a href="mailto:william231099@gmail.com">william231099@gmail.com</a></p>
+  </main>
+
+  <footer>
+    Última atualização: 20 de dezembro de 2026.
+  </footer>
+</body>
+</html>
